@@ -1,0 +1,152 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: "Microsoft YaHei", Arial, sans-serif; font-weight: bold; }
+      .text { font-family: "Microsoft YaHei", Arial, sans-serif; font-weight: normal; }
+      .label { font-family: "Microsoft YaHei", Arial, sans-serif; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- 顶部标题栏 -->
+  <rect x="0" y="0" width="1920" height="120" fill="#1F3863"/>
+
+  <!-- 幻灯片标题 -->
+  <text x="120" y="75" font-size="52" class="title" fill="#FFFFFF">
+    年度研发投入趋势
+  </text>
+
+  <!-- 图表区域 -->
+  <g transform="translate(280, 280)">
+    <!-- Y轴 -->
+    <line x1="0" y1="0" x2="0" y2="600" stroke="#333333" stroke-width="3"/>
+
+    <!-- X轴 -->
+    <line x1="0" y1="600" x2="1200" y2="600" stroke="#333333" stroke-width="3"/>
+
+    <!-- Y轴刻度和标签 -->
+    <line x1="-10" y1="0" x2="0" y2="0" stroke="#333333" stroke-width="2"/>
+    <text x="-20" y="8" text-anchor="end" font-size="22" class="text" fill="#666666">
+      500
+    </text>
+
+    <line x1="-10" y1="150" x2="0" y2="150" stroke="#333333" stroke-width="2"/>
+    <text x="-20" y="158" text-anchor="end" font-size="22" class="text" fill="#666666">
+      400
+    </text>
+
+    <line x1="-10" y1="300" x2="0" y2="300" stroke="#333333" stroke-width="2"/>
+    <text x="-20" y="308" text-anchor="end" font-size="22" class="text" fill="#666666">
+      300
+    </text>
+
+    <line x1="-10" y1="450" x2="0" y2="450" stroke="#333333" stroke-width="2"/>
+    <text x="-20" y="458" text-anchor="end" font-size="22" class="text" fill="#666666">
+      200
+    </text>
+
+    <line x1="-10" y1="600" x2="0" y2="600" stroke="#333333" stroke-width="2"/>
+    <text x="-20" y="608" text-anchor="end" font-size="22" class="text" fill="#666666">
+      100
+    </text>
+
+    <!-- 网格线（可选） -->
+    <line x1="0" y1="150" x2="1200" y2="150" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="5,5"/>
+    <line x1="0" y1="300" x2="1200" y2="300" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="5,5"/>
+    <line x1="0" y1="450" x2="1200" y2="450" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="5,5"/>
+
+    <!-- 柱状图 -->
+    <!-- 2019年 -->
+    <rect x="60" y="420" width="160" height="180" fill="#1F3863"/>
+    <text x="140" y="650" text-anchor="middle" font-size="26" class="text" fill="#333333">
+      2019
+    </text>
+    <text x="140" y="400" text-anchor="middle" font-size="28" class="label" fill="#1F3863">
+      150
+    </text>
+
+    <!-- 2020年 -->
+    <rect x="280" y="360" width="160" height="240" fill="#1F3863"/>
+    <text x="360" y="650" text-anchor="middle" font-size="26" class="text" fill="#333333">
+      2020
+    </text>
+    <text x="360" y="340" text-anchor="middle" font-size="28" class="label" fill="#1F3863">
+      200
+    </text>
+
+    <!-- 2021年 -->
+    <rect x="500" y="240" width="160" height="360" fill="#1F3863"/>
+    <text x="580" y="650" text-anchor="middle" font-size="26" class="text" fill="#333333">
+      2021
+    </text>
+    <text x="580" y="220" text-anchor="middle" font-size="28" class="label" fill="#1F3863">
+      300
+    </text>
+
+    <!-- 2022年 -->
+    <rect x="720" y="180" width="160" height="420" fill="#4A90E2"/>
+    <text x="800" y="650" text-anchor="middle" font-size="26" class="text" fill="#333333">
+      2022
+    </text>
+    <text x="800" y="160" text-anchor="middle" font-size="28" class="label" fill="#4A90E2">
+      350
+    </text>
+
+    <!-- 2023年 -->
+    <rect x="940" y="120" width="160" height="480" fill="#4A90E2"/>
+    <text x="1020" y="650" text-anchor="middle" font-size="26" class="text" fill="#333333">
+      2023
+    </text>
+    <text x="1020" y="100" text-anchor="middle" font-size="28" class="label" fill="#4A90E2">
+      400
+    </text>
+
+    <!-- Y轴标签 -->
+    <text x="-80" y="300" text-anchor="middle" font-size="24" class="text" fill="#333333"
+          transform="rotate(-90, -80, 300)">
+      投入金额（万元）
+    </text>
+
+    <!-- X轴标签 -->
+    <text x="600" y="690" text-anchor="middle" font-size="24" class="text" fill="#333333">
+      年份
+    </text>
+  </g>
+
+  <!-- 图例 -->
+  <g transform="translate(1400, 350)">
+    <rect x="0" y="0" width="50" height="50" fill="#1F3863"/>
+    <text x="70" y="35" font-size="26" class="text" fill="#333333">
+      实际投入
+    </text>
+
+    <rect x="0" y="80" width="50" height="50" fill="#4A90E2"/>
+    <text x="70" y="115" font-size="26" class="text" fill="#333333">
+      计划投入
+    </text>
+  </g>
+
+  <!-- 关键发现文本框（可选） -->
+  <rect x="1300" y="550" width="500" height="200"
+        fill="#F0F4F8" stroke="#1F3863" stroke-width="3" rx="8"/>
+  <g transform="translate(1340, 605)">
+    <text x="0" y="0" font-size="28" class="label" fill="#1F3863">
+      关键发现
+    </text>
+    <text x="0" y="50" font-size="24" class="text" fill="#333333">
+      近三年研发投入年均增长率
+    </text>
+    <text x="0" y="90" font-size="24" class="text" fill="#333333">
+      达到45%，超出行业平均水平
+    </text>
+  </g>
+
+  <!-- 数据来源 -->
+  <text x="1800" y="1040" text-anchor="end" font-size="20" class="text" fill="#999999">
+    数据来源：财务部门统计报告 2023
+  </text>
+
+  <!-- 页码 -->
+  <text x="120" y="1040" font-size="20" class="text" fill="#999999">
+    05
+  </text>
+</svg>

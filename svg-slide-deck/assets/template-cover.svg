@@ -1,0 +1,44 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: "Microsoft YaHei", Arial, sans-serif; font-weight: bold; }
+      .subtitle { font-family: "Microsoft YaHei", Arial, sans-serif; font-weight: normal; }
+      .text { font-family: "Microsoft YaHei", Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- 顶部标题栏 -->
+  <rect x="0" y="0" width="1920" height="120" fill="#1F3863"/>
+
+  <!-- 主标题 -->
+  <text x="960" y="440" text-anchor="middle" font-size="84" class="title" fill="#1F3863">
+    科研项目汇报
+  </text>
+
+  <!-- 副标题 -->
+  <text x="960" y="540" text-anchor="middle" font-size="42" class="subtitle" fill="#333333">
+    Research Project Report
+  </text>
+
+  <!-- 装饰线 -->
+  <line x1="760" y1="600" x2="1160" y2="600" stroke="#1F3863" stroke-width="3"/>
+
+  <!-- 单位名称 -->
+  <text x="960" y="700" text-anchor="middle" font-size="32" class="text" fill="#666666">
+    XX大学 XX学院
+  </text>
+
+  <!-- 汇报人 -->
+  <text x="960" y="780" text-anchor="middle" font-size="28" class="text" fill="#666666">
+    汇报人：张三
+  </text>
+
+  <!-- 日期 -->
+  <text x="960" y="850" text-anchor="middle" font-size="24" class="text" fill="#999999">
+    2024年1月
+  </text>
+
+  <!-- 可选：底部装饰图形 -->
+  <circle cx="200" cy="950" r="80" fill="#1F3863" opacity="0.05"/>
+  <circle cx="1720" cy="950" r="80" fill="#1F3863" opacity="0.05"/>
+</svg>
